@@ -69,7 +69,7 @@
 <!--START_SECTION:waka-->
 ```text
 💬 Programming Languages:
-Other        402 hrs 20 mins ███████████░░░░░░░░░░░░░░ 44.14 %
+Other        402 hrs 22 mins ███████████░░░░░░░░░░░░░░ 44.14 %
 TypeScript    195 hrs 5 mins █████░░░░░░░░░░░░░░░░░░░░ 21.40 %
 YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.86 %
 Markdown      32 hrs 44 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.59 %
@@ -142,7 +142,7 @@ git ignore            0 mins ░░░░░░░░░░░░░░░░░
 <!--START_SECTION:editors-->
 ```text
 🔥 Editors:
-VS Code                  238 hrs 5 mins ███████░░░░░░░░░░░░░░░░░░ 26.12 %
+VS Code                  238 hrs 7 mins ███████░░░░░░░░░░░░░░░░░░ 26.12 %
 Zed                     190 hrs 25 mins █████░░░░░░░░░░░░░░░░░░░░ 20.89 %
 RemoteDesktopConnection 112 hrs 21 mins ███░░░░░░░░░░░░░░░░░░░░░░ 12.33 %
 LINE                     73 hrs 23 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 8.05 %
@@ -194,7 +194,7 @@ Copilot                          0 mins ░░░░░░░░░░░░░�
 ```text
 💻 Operating System:
 Windows      761 hrs 23 mins █████████████████████░░░░ 83.53 %
-Mac           85 hrs 52 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 9.42 %
+Mac           85 hrs 54 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 9.42 %
 Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 7.05 %
 ```
 <!--END_SECTION:os-->
@@ -210,7 +210,7 @@ Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░
 <p align="center"> 
     <i>
         ⏰ Timezone : Asia/Bangkok
-        ⏰ Last Updated: <!--LAST_UPDATED-->29 November 2026 22:16:41 (UTC+7)<!--END_LAST_UPDATED-->
-        🔄️ Update Count: <!--UPDATE_COUNT-->2625<!--END_UPDATE_COUNT-->
+        ⏰ Last Updated: <!--LAST_UPDATED-->30 November 2026 06:44:41 (UTC+7)<!--END_LAST_UPDATED-->
+        🔄️ Update Count: <!--UPDATE_COUNT-->2626<!--END_UPDATE_COUNT-->
     </i>
 </p>
