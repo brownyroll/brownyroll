@@ -69,15 +69,15 @@
 <!--START_SECTION:waka-->
 ```text
 💬 Programming Languages:
-Other         404 hrs 7 mins ███████████░░░░░░░░░░░░░░ 44.08 %
-TypeScript   196 hrs 53 mins █████░░░░░░░░░░░░░░░░░░░░ 21.48 %
+Other        404 hrs 34 mins ███████████░░░░░░░░░░░░░░ 44.09 %
+TypeScript    197 hrs 4 mins █████░░░░░░░░░░░░░░░░░░░░ 21.48 %
 YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.82 %
-Markdown      32 hrs 47 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.58 %
+Markdown      32 hrs 47 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.57 %
 JavaScript    32 hrs 37 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.56 %
-PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.82 %
+PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.81 %
 Skript        20 hrs 20 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.22 %
-Bash          15 hrs 28 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.69 %
-Astro         13 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.51 %
+Bash          15 hrs 35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.70 %
+Astro         13 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.50 %
 C#            13 hrs 42 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.49 %
 Python          12 hrs 1 min ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.31 %
 Vue.js        11 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.29 %
@@ -193,9 +193,9 @@ Copilot                          0 mins ░░░░░░░░░░░░░�
 <!--START_SECTION:os-->
 ```text
 💻 Operating System:
-Windows      761 hrs 23 mins █████████████████████░░░░ 83.05 %
-Mac            91 hrs 9 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 9.94 %
-Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 7.01 %
+Windows      761 hrs 23 mins █████████████████████░░░░ 82.98 %
+Mac           91 hrs 55 mins ███░░░░░░░░░░░░░░░░░░░░░░ 10.02 %
+Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 7.00 %
 ```
 <!--END_SECTION:os-->
 </p>
@@ -210,7 +210,7 @@ Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░
 <p align="center"> 
     <i>
         ⏰ Timezone : Asia/Bangkok
-        ⏰ Last Updated: <!--LAST_UPDATED-->07 December 2026 02:55:57 (UTC+7)<!--END_LAST_UPDATED-->
-        🔄️ Update Count: <!--UPDATE_COUNT-->2636<!--END_UPDATE_COUNT-->
+        ⏰ Last Updated: <!--LAST_UPDATED-->07 December 2026 13:35:33 (UTC+7)<!--END_LAST_UPDATED-->
+        🔄️ Update Count: <!--UPDATE_COUNT-->2637<!--END_UPDATE_COUNT-->
     </i>
 </p>
