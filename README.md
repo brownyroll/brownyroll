@@ -69,11 +69,11 @@
 <!--START_SECTION:waka-->
 ```text
 💬 Programming Languages:
-Other        404 hrs 56 mins ███████████░░░░░░░░░░░░░░ 44.07 %
-TypeScript   197 hrs 26 mins █████░░░░░░░░░░░░░░░░░░░░ 21.49 %
-YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.81 %
+Other        405 hrs 21 mins ███████████░░░░░░░░░░░░░░ 44.08 %
+TypeScript   197 hrs 35 mins █████░░░░░░░░░░░░░░░░░░░░ 21.49 %
+YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.80 %
 Markdown      32 hrs 53 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.58 %
-JavaScript    32 hrs 37 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.55 %
+JavaScript    32 hrs 40 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.55 %
 PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.81 %
 Skript        20 hrs 20 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.21 %
 Bash          15 hrs 35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.70 %
@@ -81,10 +81,10 @@ Astro         13 hrs 47 mins ░░░░░░░░░░░░░░░░░
 C#            13 hrs 42 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.49 %
 Python        12 hrs 13 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.33 %
 Vue.js        11 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.28 %
-JSON          10 hrs 53 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.19 %
+JSON          10 hrs 54 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.19 %
 Groff          10 hrs 8 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.10 %
 Java           8 hrs 33 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.93 %
-Prisma         6 hrs 29 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.71 %
+Prisma         6 hrs 34 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.71 %
 HTML            5 hrs 7 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.56 %
 CSS            4 hrs 52 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.53 %
 Rust           3 hrs 10 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.35 %
@@ -210,7 +210,7 @@ Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░
 <p align="center"> 
     <i>
         ⏰ Timezone : Asia/Bangkok
-        ⏰ Last Updated: <!--LAST_UPDATED-->17 December 2026 06:47:46 (UTC+7)<!--END_LAST_UPDATED-->
-        🔄️ Update Count: <!--UPDATE_COUNT-->2651<!--END_UPDATE_COUNT-->
+        ⏰ Last Updated: <!--LAST_UPDATED-->17 December 2026 11:52:18 (UTC+7)<!--END_LAST_UPDATED-->
+        🔄️ Update Count: <!--UPDATE_COUNT-->2652<!--END_UPDATE_COUNT-->
     </i>
 </p>
