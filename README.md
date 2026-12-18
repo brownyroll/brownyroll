@@ -76,7 +76,7 @@ Markdown      32 hrs 53 mins █░░░░░░░░░░░░░░░░
 JavaScript    32 hrs 40 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.55 %
 PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.81 %
 Skript        20 hrs 20 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.21 %
-Bash          15 hrs 35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.70 %
+Bash          15 hrs 36 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.70 %
 Astro         13 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.50 %
 C#            13 hrs 42 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.49 %
 Python        12 hrs 13 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.33 %
@@ -210,7 +210,7 @@ Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░
 <p align="center"> 
     <i>
         ⏰ Timezone : Asia/Bangkok
-        ⏰ Last Updated: <!--LAST_UPDATED-->18 December 2026 04:50:10 (UTC+7)<!--END_LAST_UPDATED-->
-        🔄️ Update Count: <!--UPDATE_COUNT-->2654<!--END_UPDATE_COUNT-->
+        ⏰ Last Updated: <!--LAST_UPDATED-->18 December 2026 11:11:53 (UTC+7)<!--END_LAST_UPDATED-->
+        🔄️ Update Count: <!--UPDATE_COUNT-->2655<!--END_UPDATE_COUNT-->
     </i>
 </p>
