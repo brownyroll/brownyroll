@@ -142,17 +142,17 @@ git ignore            0 mins ░░░░░░░░░░░░░░░░░
 <!--START_SECTION:editors-->
 ```text
 🔥 Editors:
-VS Code                 241 hrs 10 mins ███████░░░░░░░░░░░░░░░░░░ 26.23 %
-Zed                     190 hrs 25 mins █████░░░░░░░░░░░░░░░░░░░░ 20.71 %
-RemoteDesktopConnection 112 hrs 21 mins ███░░░░░░░░░░░░░░░░░░░░░░ 12.22 %
-LINE                     73 hrs 23 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 7.98 %
+VS Code                 241 hrs 29 mins ███████░░░░░░░░░░░░░░░░░░ 26.24 %
+Zed                     190 hrs 25 mins █████░░░░░░░░░░░░░░░░░░░░ 20.69 %
+RemoteDesktopConnection 112 hrs 21 mins ███░░░░░░░░░░░░░░░░░░░░░░ 12.21 %
+LINE                     73 hrs 23 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 7.97 %
 MobaXterm                 52 hrs 8 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 5.67 %
 OpenJDKPlatformbinary    29 hrs 32 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.21 %
-Cursor                   28 hrs 17 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.08 %
+Cursor                   28 hrs 17 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.07 %
 Antigravity IDE          24 hrs 39 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.68 %
-Codex Vscode             21 hrs 17 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.32 %
-AnyDesk                  18 hrs 32 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.02 %
-NavicatPremium           17 hrs 43 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.93 %
+Codex Vscode             21 hrs 48 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.37 %
+AnyDesk                  18 hrs 32 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.01 %
+NavicatPremium           17 hrs 43 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.92 %
 Claude Code              16 hrs 54 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.84 %
 Antigravity              13 hrs 54 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.51 %
 Settings                 12 hrs 35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.37 %
@@ -193,9 +193,9 @@ Copilot                          0 mins ░░░░░░░░░░░░░�
 <!--START_SECTION:os-->
 ```text
 💻 Operating System:
-Windows      761 hrs 23 mins █████████████████████░░░░ 82.80 %
-Mac           93 hrs 56 mins ███░░░░░░░░░░░░░░░░░░░░░░ 10.22 %
-Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.99 %
+Windows      761 hrs 23 mins █████████████████████░░░░ 82.72 %
+Mac           94 hrs 46 mins ███░░░░░░░░░░░░░░░░░░░░░░ 10.30 %
+Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.98 %
 ```
 <!--END_SECTION:os-->
 </p>
@@ -210,7 +210,7 @@ Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░
 <p align="center"> 
     <i>
         ⏰ Timezone : Asia/Bangkok
-        ⏰ Last Updated: <!--LAST_UPDATED-->19 December 2026 23:36:46 (UTC+7)<!--END_LAST_UPDATED-->
-        🔄️ Update Count: <!--UPDATE_COUNT-->2660<!--END_UPDATE_COUNT-->
+        ⏰ Last Updated: <!--LAST_UPDATED-->20 December 2026 03:55:50 (UTC+7)<!--END_LAST_UPDATED-->
+        🔄️ Update Count: <!--UPDATE_COUNT-->2661<!--END_UPDATE_COUNT-->
     </i>
 </p>
