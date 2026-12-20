@@ -69,19 +69,19 @@
 <!--START_SECTION:waka-->
 ```text
 💬 Programming Languages:
-Other        405 hrs 21 mins ███████████░░░░░░░░░░░░░░ 44.08 %
-TypeScript   197 hrs 35 mins █████░░░░░░░░░░░░░░░░░░░░ 21.49 %
+Other        405 hrs 27 mins ███████████░░░░░░░░░░░░░░ 44.05 %
+TypeScript   197 hrs 39 mins █████░░░░░░░░░░░░░░░░░░░░ 21.48 %
 YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.80 %
-Markdown      32 hrs 53 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.58 %
+Markdown      32 hrs 56 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.58 %
 JavaScript    32 hrs 40 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.55 %
-PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.81 %
+PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.80 %
 Skript        20 hrs 20 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.21 %
 Bash          15 hrs 36 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.70 %
 Astro         13 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.50 %
 C#            13 hrs 42 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.49 %
 Python        12 hrs 13 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.33 %
 Vue.js        11 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.28 %
-JSON          10 hrs 54 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.19 %
+JSON          11 hrs 28 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.25 %
 Groff          10 hrs 8 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.10 %
 Java           8 hrs 33 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.93 %
 Prisma         6 hrs 34 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.71 %
@@ -93,7 +93,7 @@ Kotlin         2 hrs 40 mins ░░░░░░░░░░░░░░░░░
 TOML           2 hrs 22 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.26 %
 INI             2 hrs 2 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.22 %
 Ruby            2 hrs 0 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.22 %
-XML             1 hr 48 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.20 %
+XML             1 hr 50 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.20 %
 Java Properties    1 hr 22 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.15 %
 Go              1 hr 16 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.14 %
 CSHTML          1 hr 11 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.13 %
@@ -210,7 +210,7 @@ Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░
 <p align="center"> 
     <i>
         ⏰ Timezone : Asia/Bangkok
-        ⏰ Last Updated: <!--LAST_UPDATED-->20 December 2026 03:55:50 (UTC+7)<!--END_LAST_UPDATED-->
-        🔄️ Update Count: <!--UPDATE_COUNT-->2661<!--END_UPDATE_COUNT-->
+        ⏰ Last Updated: <!--LAST_UPDATED-->20 December 2026 10:52:59 (UTC+7)<!--END_LAST_UPDATED-->
+        🔄️ Update Count: <!--UPDATE_COUNT-->2662<!--END_UPDATE_COUNT-->
     </i>
 </p>
