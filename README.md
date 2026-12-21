@@ -69,14 +69,14 @@
 <!--START_SECTION:waka-->
 ```text
 💬 Programming Languages:
-Other        405 hrs 27 mins ███████████░░░░░░░░░░░░░░ 44.05 %
-TypeScript   197 hrs 39 mins █████░░░░░░░░░░░░░░░░░░░░ 21.48 %
-YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.80 %
-Markdown      32 hrs 56 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.58 %
+Other        405 hrs 27 mins ███████████░░░░░░░░░░░░░░ 44.01 %
+TypeScript   197 hrs 39 mins █████░░░░░░░░░░░░░░░░░░░░ 21.46 %
+YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.79 %
+Markdown      33 hrs 47 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.67 %
 JavaScript    32 hrs 40 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.55 %
 PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.80 %
 Skript        20 hrs 20 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.21 %
-Bash          15 hrs 36 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.70 %
+Bash          15 hrs 36 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.69 %
 Astro         13 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.50 %
 C#            13 hrs 42 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.49 %
 Python        12 hrs 13 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.33 %
@@ -210,7 +210,7 @@ Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░
 <p align="center"> 
     <i>
         ⏰ Timezone : Asia/Bangkok
-        ⏰ Last Updated: <!--LAST_UPDATED-->21 December 2026 04:09:18 (UTC+7)<!--END_LAST_UPDATED-->
-        🔄️ Update Count: <!--UPDATE_COUNT-->2665<!--END_UPDATE_COUNT-->
+        ⏰ Last Updated: <!--LAST_UPDATED-->21 December 2026 11:17:52 (UTC+7)<!--END_LAST_UPDATED-->
+        🔄️ Update Count: <!--UPDATE_COUNT-->2666<!--END_UPDATE_COUNT-->
     </i>
 </p>
