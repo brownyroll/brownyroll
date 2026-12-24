@@ -69,11 +69,11 @@
 <!--START_SECTION:waka-->
 ```text
 💬 Programming Languages:
-Other        405 hrs 27 mins ███████████░░░░░░░░░░░░░░ 44.01 %
-TypeScript   197 hrs 39 mins █████░░░░░░░░░░░░░░░░░░░░ 21.46 %
-YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.79 %
-Markdown      33 hrs 47 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.67 %
-JavaScript    32 hrs 40 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.55 %
+Other        406 hrs 16 mins ███████████░░░░░░░░░░░░░░ 44.03 %
+TypeScript    198 hrs 4 mins █████░░░░░░░░░░░░░░░░░░░░ 21.46 %
+YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.78 %
+Markdown       34 hrs 3 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.69 %
+JavaScript    32 hrs 40 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.54 %
 PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.80 %
 Skript        20 hrs 20 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.21 %
 Bash          15 hrs 36 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.69 %
@@ -81,13 +81,13 @@ Astro         13 hrs 47 mins ░░░░░░░░░░░░░░░░░
 C#            13 hrs 42 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.49 %
 Python        12 hrs 13 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.33 %
 Vue.js        11 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.28 %
-JSON          11 hrs 28 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.25 %
+JSON          11 hrs 28 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.24 %
 Groff          10 hrs 8 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.10 %
 Java           8 hrs 33 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.93 %
 Prisma         6 hrs 34 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.71 %
 HTML            5 hrs 7 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.56 %
-CSS            4 hrs 52 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.53 %
-Rust           3 hrs 10 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.35 %
+CSS            4 hrs 53 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.53 %
+Rust           3 hrs 10 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.34 %
 Text            3 hrs 0 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.33 %
 Kotlin         2 hrs 40 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.29 %
 TOML           2 hrs 22 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.26 %
@@ -101,7 +101,7 @@ C++              1 hr 0 mins ░░░░░░░░░░░░░░░░░
 JSX                  59 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.11 %
 SQL                  52 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.10 %
 HTTP Request         49 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.09 %
-Git Config           35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.07 %
+Git Config           35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.06 %
 Batchfile            32 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.06 %
 Gosu                 28 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.05 %
 Docker               22 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.04 %
@@ -142,25 +142,25 @@ git ignore            0 mins ░░░░░░░░░░░░░░░░░
 <!--START_SECTION:editors-->
 ```text
 🔥 Editors:
-VS Code                 241 hrs 30 mins ███████░░░░░░░░░░░░░░░░░░ 26.22 %
-Zed                     190 hrs 25 mins █████░░░░░░░░░░░░░░░░░░░░ 20.67 %
-RemoteDesktopConnection 112 hrs 21 mins ███░░░░░░░░░░░░░░░░░░░░░░ 12.20 %
-LINE                     73 hrs 23 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 7.97 %
-MobaXterm                 52 hrs 8 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 5.66 %
-OpenJDKPlatformbinary    29 hrs 32 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.21 %
+VS Code                 242 hrs 29 mins ███████░░░░░░░░░░░░░░░░░░ 26.28 %
+Zed                     190 hrs 25 mins █████░░░░░░░░░░░░░░░░░░░░ 20.64 %
+RemoteDesktopConnection 112 hrs 21 mins ███░░░░░░░░░░░░░░░░░░░░░░ 12.18 %
+LINE                     73 hrs 23 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 7.95 %
+MobaXterm                 52 hrs 8 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 5.65 %
+OpenJDKPlatformbinary    29 hrs 32 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.20 %
 Cursor                   28 hrs 17 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.07 %
-Antigravity IDE          24 hrs 39 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.68 %
-Codex Vscode             22 hrs 38 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.46 %
+Antigravity IDE          24 hrs 39 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.67 %
+Codex Vscode             23 hrs 11 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.51 %
 AnyDesk                  18 hrs 32 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.01 %
 NavicatPremium           17 hrs 43 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.92 %
 Claude Code              16 hrs 54 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.83 %
 Antigravity              13 hrs 54 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.51 %
-Settings                 12 hrs 35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.37 %
-MicrosoftOutlook          11 hrs 6 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.21 %
-WindowsTerminalHost       11 hrs 6 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.21 %
-TaskManager               8 hrs 36 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.94 %
-Antigravity Desktop       6 hrs 30 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.71 %
-OpenCode                  5 hrs 12 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.57 %
+Settings                 12 hrs 35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.36 %
+MicrosoftOutlook          11 hrs 6 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.20 %
+WindowsTerminalHost       11 hrs 6 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.20 %
+TaskManager               8 hrs 36 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.93 %
+Antigravity Desktop       6 hrs 30 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.70 %
+OpenCode                  5 hrs 12 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.56 %
 Unknown Editor            3 hrs 56 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.43 %
 WindowsCommandProcessor   2 hrs 44 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.30 %
 DiscordCanary             2 hrs 27 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.27 %
@@ -193,9 +193,9 @@ Copilot                          0 mins ░░░░░░░░░░░░░�
 <!--START_SECTION:os-->
 ```text
 💻 Operating System:
-Windows      761 hrs 23 mins █████████████████████░░░░ 82.65 %
-Mac           95 hrs 37 mins ███░░░░░░░░░░░░░░░░░░░░░░ 10.38 %
-Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.97 %
+Windows      761 hrs 23 mins █████████████████████░░░░ 82.51 %
+Mac            97 hrs 8 mins ███░░░░░░░░░░░░░░░░░░░░░░ 10.53 %
+Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.96 %
 ```
 <!--END_SECTION:os-->
 </p>
@@ -210,7 +210,7 @@ Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░
 <p align="center"> 
     <i>
         ⏰ Timezone : Asia/Bangkok
-        ⏰ Last Updated: <!--LAST_UPDATED-->24 December 2026 05:37:24 (UTC+7)<!--END_LAST_UPDATED-->
-        🔄️ Update Count: <!--UPDATE_COUNT-->2673<!--END_UPDATE_COUNT-->
+        ⏰ Last Updated: <!--LAST_UPDATED-->24 December 2026 12:05:51 (UTC+7)<!--END_LAST_UPDATED-->
+        🔄️ Update Count: <!--UPDATE_COUNT-->2674<!--END_UPDATE_COUNT-->
     </i>
 </p>
