@@ -69,29 +69,29 @@
 <!--START_SECTION:waka-->
 ```text
 💬 Programming Languages:
-Other        410 hrs 15 mins ███████████░░░░░░░░░░░░░░ 44.09 %
-TypeScript   198 hrs 38 mins █████░░░░░░░░░░░░░░░░░░░░ 21.35 %
-YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.72 %
-Markdown      34 hrs 15 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.68 %
-JavaScript    32 hrs 46 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.52 %
-PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.77 %
-Skript        20 hrs 20 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.19 %
-Bash          16 hrs 44 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.80 %
-Astro         13 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.48 %
-C#            13 hrs 42 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.47 %
+Other        414 hrs 52 mins ███████████░░░░░░░░░░░░░░ 44.33 %
+TypeScript   198 hrs 53 mins █████░░░░░░░░░░░░░░░░░░░░ 21.25 %
+YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.69 %
+Markdown      34 hrs 18 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.67 %
+JavaScript    32 hrs 48 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.51 %
+PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.76 %
+Skript        20 hrs 20 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.17 %
+Bash          16 hrs 59 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.82 %
+Astro         13 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.47 %
+C#            13 hrs 42 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.46 %
 Python        12 hrs 13 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.31 %
-Vue.js        11 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.27 %
+Vue.js        11 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.26 %
 JSON          11 hrs 28 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.23 %
-Groff          10 hrs 8 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.09 %
-Java           8 hrs 33 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.92 %
-Prisma         6 hrs 34 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.71 %
-CSS            5 hrs 30 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.59 %
+Groff          10 hrs 8 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.08 %
+Java           8 hrs 33 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.91 %
+Prisma         6 hrs 34 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.70 %
+CSS            5 hrs 35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.60 %
 HTML            5 hrs 7 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.55 %
-Rust           3 hrs 14 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.35 %
+Rust           3 hrs 18 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.35 %
 Text            3 hrs 0 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.32 %
 Kotlin         2 hrs 40 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.29 %
-TOML           2 hrs 22 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.26 %
-C++             2 hrs 6 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.23 %
+TOML           2 hrs 22 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.25 %
+C++             2 hrs 6 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.22 %
 INI             2 hrs 2 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.22 %
 Ruby            2 hrs 0 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.22 %
 XML             1 hr 50 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.20 %
@@ -142,40 +142,40 @@ git ignore            0 mins ░░░░░░░░░░░░░░░░░
 <!--START_SECTION:editors-->
 ```text
 🔥 Editors:
-VS Code                  245 hrs 5 mins ███████░░░░░░░░░░░░░░░░░░ 26.34 %
-Zed                     190 hrs 25 mins █████░░░░░░░░░░░░░░░░░░░░ 20.46 %
-RemoteDesktopConnection 112 hrs 21 mins ███░░░░░░░░░░░░░░░░░░░░░░ 12.07 %
-LINE                     73 hrs 23 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 7.89 %
-MobaXterm                 52 hrs 8 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 5.60 %
-OpenJDKPlatformbinary    29 hrs 32 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.18 %
-Cursor                   28 hrs 17 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.04 %
-Codex Vscode             27 hrs 16 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.93 %
-Antigravity IDE          24 hrs 39 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.65 %
-AnyDesk                  18 hrs 32 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.99 %
-NavicatPremium           17 hrs 43 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.90 %
-Claude Code              16 hrs 54 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.82 %
-Antigravity               14 hrs 3 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.51 %
+VS Code                 246 hrs 18 mins ███████░░░░░░░░░░░░░░░░░░ 26.32 %
+Zed                     190 hrs 25 mins █████░░░░░░░░░░░░░░░░░░░░ 20.35 %
+RemoteDesktopConnection 112 hrs 21 mins ███░░░░░░░░░░░░░░░░░░░░░░ 12.01 %
+LINE                     73 hrs 23 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 7.84 %
+MobaXterm                 52 hrs 8 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 5.57 %
+Codex Vscode             30 hrs 36 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.27 %
+OpenJDKPlatformbinary    29 hrs 32 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.16 %
+Cursor                   28 hrs 17 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.02 %
+Antigravity IDE          24 hrs 39 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.63 %
+AnyDesk                  18 hrs 32 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.98 %
+NavicatPremium           17 hrs 43 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.89 %
+Claude Code              16 hrs 54 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.81 %
+Antigravity               14 hrs 3 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.50 %
 Settings                 12 hrs 35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.35 %
 MicrosoftOutlook          11 hrs 6 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.19 %
 WindowsTerminalHost       11 hrs 6 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.19 %
-TaskManager               8 hrs 36 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.93 %
-Antigravity Desktop       7 hrs 27 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.80 %
+TaskManager               8 hrs 36 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.92 %
+Antigravity Desktop       8 hrs 14 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.88 %
 OpenCode                  5 hrs 12 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.56 %
 Unknown Editor            3 hrs 56 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.42 %
-WindowsCommandProcessor   2 hrs 44 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.30 %
+WindowsCommandProcessor   2 hrs 44 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.29 %
 DiscordCanary             2 hrs 27 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.26 %
 Microsoft.Notes            2 hrs 9 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.23 %
 IntelliJIDEACommunityEdition    2 hrs 2 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.22 %
 MicrosoftManagementConsole    1 hr 52 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.20 %
 LineMediaPlayer            1 hr 21 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.15 %
 MicrosoftCopilot           1 hr 11 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.13 %
-DockerDesktop               1 hr 4 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.12 %
+DockerDesktop               1 hr 4 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.11 %
 DesktopSSHClient                55 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.10 %
 MicrosoftTeams                  50 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.09 %
 Postman                         50 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.09 %
 Aseprite                        45 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.08 %
 MicrosoftEdge                   40 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.07 %
-Opencode Cli                    19 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.04 %
+Opencode Cli                    19 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.03 %
 Java(TM)PlatformSEbinary         18 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.03 %
 Copilot CLI                     16 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.03 %
 AdobeLightroomClassic           14 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.03 %
@@ -193,9 +193,9 @@ Copilot                          0 mins ░░░░░░░░░░░░░�
 <!--START_SECTION:os-->
 ```text
 💻 Operating System:
-Windows      761 hrs 23 mins ████████████████████░░░░░ 81.82 %
-Mac          104 hrs 55 mins ███░░░░░░░░░░░░░░░░░░░░░░ 11.28 %
-Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.90 %
+Windows      761 hrs 23 mins ████████████████████░░░░░ 81.36 %
+Mac          110 hrs 15 mins ███░░░░░░░░░░░░░░░░░░░░░░ 11.78 %
+Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.86 %
 ```
 <!--END_SECTION:os-->
 </p>
@@ -210,7 +210,7 @@ Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░
 <p align="center"> 
     <i>
         ⏰ Timezone : Asia/Bangkok
-        ⏰ Last Updated: <!--LAST_UPDATED-->30 December 2026 20:45:02 (UTC+7)<!--END_LAST_UPDATED-->
-        🔄️ Update Count: <!--UPDATE_COUNT-->2692<!--END_UPDATE_COUNT-->
+        ⏰ Last Updated: <!--LAST_UPDATED-->31 December 2026 07:08:18 (UTC+7)<!--END_LAST_UPDATED-->
+        🔄️ Update Count: <!--UPDATE_COUNT-->2693<!--END_UPDATE_COUNT-->
     </i>
 </p>
