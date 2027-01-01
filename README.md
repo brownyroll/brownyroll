@@ -69,37 +69,37 @@
 <!--START_SECTION:waka-->
 ```text
 💬 Programming Languages:
-Other        414 hrs 52 mins ███████████░░░░░░░░░░░░░░ 44.33 %
-TypeScript   198 hrs 53 mins █████░░░░░░░░░░░░░░░░░░░░ 21.25 %
-YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.69 %
-Markdown      34 hrs 18 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.67 %
-JavaScript    32 hrs 48 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.51 %
-PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.76 %
+Other        416 hrs 20 mins ███████████░░░░░░░░░░░░░░ 44.35 %
+TypeScript   199 hrs 34 mins █████░░░░░░░░░░░░░░░░░░░░ 21.26 %
+YAML          62 hrs 33 mins ██░░░░░░░░░░░░░░░░░░░░░░░ 6.66 %
+Markdown      34 hrs 37 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.69 %
+JavaScript    32 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 3.50 %
+PHP           25 hrs 49 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.75 %
 Skript        20 hrs 20 mins █░░░░░░░░░░░░░░░░░░░░░░░░ 2.17 %
-Bash          16 hrs 59 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.82 %
+Bash          17 hrs 14 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.84 %
 Astro         13 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.47 %
 C#            13 hrs 42 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.46 %
-Python        12 hrs 13 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.31 %
+Python        12 hrs 13 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.30 %
 Vue.js        11 hrs 47 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.26 %
-JSON          11 hrs 28 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.23 %
+JSON          11 hrs 29 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.22 %
 Groff          10 hrs 8 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 1.08 %
 Java           8 hrs 33 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.91 %
 Prisma         6 hrs 34 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.70 %
-CSS            5 hrs 35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.60 %
+CSS            5 hrs 35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.59 %
 HTML            5 hrs 7 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.55 %
-Rust           3 hrs 18 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.35 %
+Rust           3 hrs 22 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.36 %
 Text            3 hrs 0 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.32 %
 Kotlin         2 hrs 40 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.29 %
 TOML           2 hrs 22 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.25 %
 C++             2 hrs 6 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.22 %
 INI             2 hrs 2 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.22 %
-Ruby            2 hrs 0 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.22 %
+Ruby            2 hrs 0 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.21 %
 XML             1 hr 50 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.20 %
 Java Properties    1 hr 22 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.15 %
 Go              1 hr 16 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.14 %
 CSHTML          1 hr 11 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.13 %
+SQL              1 hr 0 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.11 %
 JSX                  59 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.11 %
-SQL                  52 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.09 %
 HTTP Request         49 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.09 %
 Git Config           35 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.06 %
 Batchfile            32 mins ░░░░░░░░░░░░░░░░░░░░░░░░░ 0.06 %
@@ -210,7 +210,7 @@ Linux         64 hrs 13 mins ██░░░░░░░░░░░░░░░
 <p align="center"> 
     <i>
         ⏰ Timezone : Asia/Bangkok
-        ⏰ Last Updated: <!--LAST_UPDATED-->01 January 2027 06:12:24 (UTC+7)<!--END_LAST_UPDATED-->
-        🔄️ Update Count: <!--UPDATE_COUNT-->2696<!--END_UPDATE_COUNT-->
+        ⏰ Last Updated: <!--LAST_UPDATED-->01 January 2027 12:39:49 (UTC+7)<!--END_LAST_UPDATED-->
+        🔄️ Update Count: <!--UPDATE_COUNT-->2697<!--END_UPDATE_COUNT-->
     </i>
 </p>
